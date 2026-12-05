@@ -1,24 +1,24 @@
 {
  "property": "Alpstay – Smart Hotel Saslong",
  "source": "La Scatola",
- "generated": "2026-12-04T03:54:18Z",
+ "generated": "2026-12-05T03:54:26Z",
  "days": {
-  "2026-12-04": {
+  "2026-12-05": {
    "rooms": {
     "101": {
      "max": 2,
-     "lang": "en",
-     "dep": true
-    },
-    "102": {
-     "max": 3,
-     "lang": "it",
-     "dep": true
+     "lang": "de",
+     "dep": false
     },
     "103": {
      "max": 2,
      "lang": "pt",
-     "dep": false
+     "dep": true
+    },
+    "104": {
+     "max": 3,
+     "lang": "it",
+     "dep": true
     },
     "105": {
      "max": 1,
@@ -32,18 +32,18 @@
     },
     "107": {
      "max": 2,
-     "lang": "en",
-     "dep": true
-    },
-    "108": {
-     "max": 3,
      "lang": "it",
      "dep": true
     },
     "109": {
      "max": 2,
-     "lang": "en",
+     "lang": "it",
      "dep": true
+    },
+    "110": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
     },
     "111": {
      "max": 2,
@@ -53,12 +53,12 @@
     "113": {
      "max": 2,
      "lang": "en",
-     "dep": false
+     "dep": true
     },
     "114": {
-     "max": 1,
+     "max": 2,
      "lang": "it",
-     "dep": true
+     "dep": false
     },
     "201": {
      "max": 2,
@@ -73,7 +73,7 @@
     "203": {
      "max": 2,
      "lang": "it",
-     "dep": true
+     "dep": false
     },
     "204": {
      "max": 2,
@@ -91,7 +91,7 @@
      "dep": true
     },
     "209": {
-     "max": 2,
+     "max": 1,
      "lang": "it",
      "dep": true
     },
@@ -118,187 +118,16 @@
     "301": {
      "max": 2,
      "lang": "it",
-     "dep": true
-    },
-    "303": {
-     "max": 2,
-     "lang": "it",
-     "dep": true
-    },
-    "304": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "305": {
-     "max": 2,
-     "lang": "it",
-     "dep": true
-    },
-    "306": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    },
-    "307": {
-     "max": 1,
-     "lang": "it",
-     "dep": true
-    },
-    "308": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "309": {
-     "max": 2,
-     "lang": "it",
-     "dep": true
-    },
-    "311": {
-     "max": 1,
-     "lang": "it",
-     "dep": true
-    },
-    "312": {
-     "max": 1,
-     "lang": null,
-     "dep": false
-    },
-    "313": {
-     "max": 2,
-     "lang": "it",
-     "dep": true
-    },
-    "314": {
-     "max": 2,
-     "lang": "it",
-     "dep": false
-    },
-    "401": {
-     "max": 2,
-     "lang": "en",
-     "dep": true
-    },
-    "405": {
-     "max": 2,
-     "lang": "it",
-     "dep": true
-    }
-   },
-   "names_enc": {
-    "alg": "AES-GCM/PBKDF2-SHA256",
-    "iter": 250000,
-    "salt": "k6BuNT0CtL5Jv2vwO4S3ZA==",
-    "iv": "BWJbbNaRsuALLKKl",
-    "ct": "nfKoDcDgjM76HwnX/1KE6OFLWanHNpem3hsBQeR2J4vaQU6TOoEeUKofNPhg9EvRmO9VOJvL/AXEieR5rZgUs+uDp6YyyjkFGVS97ZYcvx6CWlagXELmDTn4O/T7MWEDbVvso9jNI38mr1yyZPGKvkkTZXXmVF/kIIqHrot1x12o9rG/0sERnQVJUwnX7LKi8OXxGt3S8dwd2/03fJLBjNZSLy94P7KdeivMvd5QCviwramb+jM1Mh4cge3/Igj3LyVHGYrMEn3zhUfZxKrxcGeE3YmWJ5wa+uLHtIuDTZsJhBcxE5e/XU0O2C6SAAkoHoYmYnXWnIDv9U22yCCItn16yV1AxAhXvnPa+37zPWn2JzehYiMooldN2lp90eUN9hPdN4SvdcMUNiS7cozPgAVBy3kCw70TCALq4+biqfsvYjsuWh2QdfzXJI6ha7Je0FtegFh61QT6ogRioLKBkJ5Gan0mdCKGgnbFIA2hm+u0f4RFtGDnARQMkr06DtQqVOFeXJcyjCMnU/8+TAJ2yd67F0FN5kRs2EwdiALMCnflOWYQW9bnaEoeS9JNgaRX5Jntj9sL4iPyc5N6WDtc2dDY5uLxPkHQ/zzQST+0IlhQacuCX7+WToxEncCp4eadMWGV4SJZcJgPU3z4MmhC5+LsYlZ4wwJxBesu1CxQVg5ZH9exOh1hjXFPe38FiAvARaW3Ms8puvA68LP9CUYHKRL8pr2JqJVVtaOaYPCBcS8wMp4Be0Z/WycvMV+pTAJDO2I8bR8IvG7KtPbdek2am8Adxiu5x5jqzXRaufBRKijOQb0IA/7Hmz7ZnXiRg+Z0mRCUYuoALps8HC38VLn+dpFvameeEhGtWQu4Hm2w18zMWv+Mk0W7Ch97HEiBHWO5KkncG9mhjsbKLzXEH5O8hpsYobnHlgnvPYhBGprymPXB/9BmhYNA0ZqYKP/vaPs8oA6YW/l/54iwN4OxEIj4tuBd7KvZN2zKgvx+59gDcQTmOsTgn6ZDHoHQIW7w57uWDrBL58oxajIat01rISh32VVcMYeoKkzu8w=="
-   }
-  },
-  "2026-12-05": {
-   "rooms": {
-    "101": {
-     "max": 2,
-     "lang": null,
-     "dep": false
-    },
-    "102": {
-     "max": 2,
-     "lang": null,
-     "dep": false
-    },
-    "103": {
-     "max": 2,
-     "lang": "pt",
-     "dep": true
-    },
-    "105": {
-     "max": 1,
-     "lang": null,
-     "dep": true
-    },
-    "106": {
-     "max": 3,
-     "lang": null,
-     "dep": true
-    },
-    "107": {
-     "max": 2,
-     "lang": null,
-     "dep": true
-    },
-    "109": {
-     "max": 2,
-     "lang": null,
-     "dep": true
-    },
-    "111": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    },
-    "113": {
-     "max": 2,
-     "lang": "en",
-     "dep": true
-    },
-    "114": {
-     "max": 2,
-     "lang": null,
-     "dep": false
-    },
-    "201": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    },
-    "202": {
-     "max": 2,
-     "lang": "he",
-     "dep": false
-    },
-    "203": {
-     "max": 2,
-     "lang": null,
-     "dep": false
-    },
-    "204": {
-     "max": 2,
-     "lang": "he",
-     "dep": false
-    },
-    "205": {
-     "max": 2,
-     "lang": null,
-     "dep": true
-    },
-    "211": {
-     "max": 2,
-     "lang": "es",
-     "dep": false
-    },
-    "212": {
-     "max": 2,
-     "lang": "es",
-     "dep": false
-    },
-    "214": {
-     "max": 2,
-     "lang": null,
-     "dep": false
-    },
-    "301": {
-     "max": 2,
-     "lang": null,
      "dep": false
     },
     "302": {
      "max": 2,
-     "lang": null,
+     "lang": "es",
      "dep": false
     },
     "303": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "304": {
@@ -308,10 +137,15 @@
     },
     "305": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "306": {
+     "max": 2,
+     "lang": "de",
+     "dep": true
+    },
+    "307": {
      "max": 2,
      "lang": "de",
      "dep": true
@@ -323,7 +157,7 @@
     },
     "310": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "312": {
@@ -336,25 +170,30 @@
      "lang": "it",
      "dep": false
     },
-    "405": {
+    "401": {
      "max": 2,
      "lang": null,
+     "dep": true
+    },
+    "405": {
+     "max": 2,
+     "lang": "it",
      "dep": false
     }
    },
    "names_enc": {
     "alg": "AES-GCM/PBKDF2-SHA256",
     "iter": 250000,
-    "salt": "vsomw8fBEJQHj9+IGq+FNw==",
-    "iv": "Fakn3WAIR9OU0rhg",
-    "ct": "0GL79v1K+qLOKfQjBcJ++KyuKvD/7Fce4OXxHkvuqAhdjHqm6RpiImBb7fpclx0KIioNhzv6LMqpddoMkanmYs7IB81cKZGpKEy8aGKgYo9qweUu2ImbJcplO6Suob4QUBzAtBisuzjAaIzWbZaBTrmJz1YukeBl1Or9DZwKxut+ylTvkyAICQE5YlEvKRPzeV34Rfj+DVJW+yyABAbrFl8sIUcxRXrs2aiN4RCv8d2qFSFRjhZzXUlELXZ7M4tpdwgqkGyI2LUBl4tVQOGUi7sa6zcMpwSOSlL9JTL7eodkdqyRZxfBk8gkJtsJofNGleIVLiHRW8dsO13KXIoSbIerNMt7taVPceX0gCZPmvALvkUegKZjLOCmJtB5yZzD8l4cyDWk9X8xhMOkLKyrPXLS4Vk="
+    "salt": "gV7h4+Yjz7YiPRBqyIFa/g==",
+    "iv": "AnsceJG9cL6pBB8e",
+    "ct": "gw+dUUNbZjDxfrQJGP86cJUZuq8dIDjrK/bVy5LirfG6xi/LwVQeeb6JkFDc3l9ovPGWAJfm386dk4BjsxN5KiT1HbzNgaPAch+FGAgdIzD+GwfQ2BKjtGjJT8yWVq5Ov5HL7B94y3i7U0CEkiDCkBtTTD2SR53/49oBUwykr3AaOeg+KkW9ApEG0Saz0tG9gjm30DXbd3O606Zo30Ayum65RFsWA/T1nW16ll6bsWbGMvbOpomBXX5Iy0PnVZ80MRm0zURQiNslhcWV7LcCDzlvk/auDB8mmBZNcrTGVKTf0EfNcXSVoXuM+u9CGVt2adIq1F18qX7I9aVlpvH1/Kp/SzHaJkDyWqLPyPdQeGQjGUnvJIrxxBpxsdylbeg8MbkUgQnpBvQiFRaVHnjX9l49XJDEErjZSQApKN8JYS3wiSgi7EPbJ/+es6JNOyIAAJ9hp/xjBTJrdiP7Xj9KEAxU2aZoq+abIZFqBqwFq1Yp/c37JABW9Xq/5BxYaHi5TvUrbXOx7Xmzk1ZWWuzG9ryacG70PPmC/JGwyqeF6sdzStn7hb9aQh+OHIeTFAxdBg4ntYgcBNiNy5PpI2KzDJ2Wc3kPsWoaihqKe2MNRxXc/7OtOermgAWOTuDvIZbMYZtQ6jDlzIzYBx8osJt+8W4mN8HdDPnTUsjJUF7oGyHDsipZCOa8F4BvkoOFKr4i3nCDRAFV6gnFM6wjoZiZTZzeB8gVei0fB7U2fg64H0X/4qekf+DBqxHIoVHNUnDMzq+9BM/AR7pBujsbs6D5dvrd7WcvE1kD/teo92yKWbRsOMpAp5L+v/vYGjhogUJguIaBWovcv+RbhzVcXywNgJgbAI3WvilNLD99lpXGvfhy8hcyY3H98zeIoVXPVQMa2qdGRvCQdzGjPeVYHYRsdP1s6zfmg1JB32qPo2xserg8efOLuSEQ/z+92AnMldEKhC4K8iNxetA+5OmSB5Or7npHCD+5QpqI1qiv3dQ5VL4GvmDKcfC8"
    }
   },
   "2026-12-06": {
    "rooms": {
     "101": {
      "max": 2,
-     "lang": null,
+     "lang": "de",
      "dep": true
     },
     "102": {
@@ -399,7 +238,7 @@
     },
     "110": {
      "max": 2,
-     "lang": null,
+     "lang": "en",
      "dep": true
     },
     "111": {
@@ -419,7 +258,7 @@
     },
     "114": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "201": {
@@ -434,7 +273,7 @@
     },
     "203": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "204": {
@@ -494,17 +333,17 @@
     },
     "301": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": true
     },
     "302": {
      "max": 2,
-     "lang": null,
+     "lang": "es",
      "dep": true
     },
     "303": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": true
     },
     "304": {
@@ -514,7 +353,7 @@
     },
     "305": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": true
     },
     "306": {
@@ -539,7 +378,7 @@
     },
     "310": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "311": {
@@ -574,7 +413,7 @@
     },
     "405": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": true
     },
     "406": {
@@ -591,9 +430,255 @@
    "names_enc": {
     "alg": "AES-GCM/PBKDF2-SHA256",
     "iter": 250000,
-    "salt": "ir2vAZEVxL34IwVNQjsCWA==",
-    "iv": "Mtd5q4ZPAi2Hg8NM",
-    "ct": "KGU5N92Ql7vMlY4NjAOVCkDFnMIRl5pJs8TAEpSEGviXxTKIMNyNlZksNwnWP6HYdRFUrJifg2z62JC4fO88YACyOPhLtDWKET/8jBJEbPShAnTyZcaNg2038BRIBMB6AeD9YgZVOO8S6Gu4RVN++dVrXBGg56yK6AOyDIldE6QjvnHGJ0tN5R0T1wMpKUnLrFGc8F7DZKyHF2AYuXlFJGgOr4KHUq0uzI88HYTxmP8tCzbuXvkDSCAEYA0="
+    "salt": "21z8ATV6VeoCMhidpNu3pw==",
+    "iv": "jI1mxvPIhk9rg83y",
+    "ct": "k9HHTyGnWJ1DYFb6t1oJ57mG05SltiEdW5ymGWaWCYbkBvbSSiUDlDOG5eYA8xj8jadM5vAtOPsjNz6tQ3wXOdUCJlwU2fPCSZIoYOoM0+b5/ooPHLr30jSQOhanbIVOY/HE1yFpSAmygUmWttBZi2laK1GE4RWk5yGJm7ZJkz4gJVOB/xZVxmSFGcI+AWPpZpjoay379NsYEWKJaywTtn00eUH15RXqkV7dYCBM/5Ib5peL4OvFxd/+g9uSTuuWDTytrsmGAvlVkrdlz3ouYk5UvtYkNS3vg4+rilN7IexMcZJl6fbYBQ8/1m6euUzWdJ2sE2JfAEbpsAW6rDzO/z0OzhmR4U+xIqe+LvEywyV7v53gB00mPd7Z6nX+e4fn2TzcWqgOg1C1RW1GvzzQxLmHwWUHQ20qwDthJ14MS5/WRvobp6o8dNiNgnGy3KbEv7ghyZUhtzRRHcG5C/fJtfX8XfbsvxRg5gWC4y8Sn4J9Ju1yEaM1YBNs2oDwOKFB/sZ9/q5+Y6QDfKIfM+Qihau671+S9FuMcmWPBjy+Dc8H2+63StOrUXI="
+   }
+  },
+  "2026-12-07": {
+   "rooms": {
+    "101": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "102": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "103": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "104": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "105": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "106": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "107": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "108": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "109": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "110": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "111": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "112": {
+     "max": 4,
+     "lang": null,
+     "dep": false
+    },
+    "113": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "114": {
+     "max": 2,
+     "lang": "it",
+     "dep": true
+    },
+    "201": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "202": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "203": {
+     "max": 2,
+     "lang": "it",
+     "dep": false
+    },
+    "204": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "205": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "206": {
+     "max": 1,
+     "lang": null,
+     "dep": true
+    },
+    "207": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "208": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "209": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "210": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "211": {
+     "max": 2,
+     "lang": "es",
+     "dep": false
+    },
+    "212": {
+     "max": 2,
+     "lang": "es",
+     "dep": false
+    },
+    "213": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "214": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "301": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "302": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "303": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "304": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "305": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "306": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "307": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "308": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "309": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "310": {
+     "max": 2,
+     "lang": "it",
+     "dep": true
+    },
+    "311": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "312": {
+     "max": 1,
+     "lang": null,
+     "dep": false
+    },
+    "313": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "314": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "401": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "403": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "405": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "406": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "408": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    }
+   },
+   "names_enc": {
+    "alg": "AES-GCM/PBKDF2-SHA256",
+    "iter": 250000,
+    "salt": "HWA3jJS41IzwPMQzUnwIog==",
+    "iv": "JYzJVW1KTBn3jzvN",
+    "ct": "S06eYX8efbvIsa+5g18y6WG16ALmcghYvHm+RsbCejIbETz6JRcnJTr0TbPlXOj++Gv1vViC2ipOMCziJMdwejszaByzBEcmL7hg6X+AoURmYHiKf7IljWClnPCZ8HN1KzHSEAqXvrL6GJ7SVr4fCg5/ydFG5yI3i90WySk49a9XbKBogwiOCzjvYzXgPqrtsloaWNhy/HxX"
    }
   }
  }
