@@ -1,201 +1,10 @@
 {
  "property": "Alpstay – Smart Hotel Saslong",
  "source": "La Scatola",
- "generated": "2026-12-22T03:53:21Z",
+ "generated": "2026-12-23T03:53:24Z",
  "days": {
-  "2026-12-22": {
-   "rooms": {
-    "101": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "102": {
-     "max": 2,
-     "lang": "de",
-     "dep": true
-    },
-    "103": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "104": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "105": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "106": {
-     "max": 3,
-     "lang": "en",
-     "dep": false
-    },
-    "107": {
-     "max": 2,
-     "lang": "nl",
-     "dep": false
-    },
-    "108": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    },
-    "109": {
-     "max": 2,
-     "lang": "nl",
-     "dep": false
-    },
-    "111": {
-     "max": 2,
-     "lang": "it",
-     "dep": true
-    },
-    "113": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "114": {
-     "max": 2,
-     "lang": "it",
-     "dep": true
-    },
-    "201": {
-     "max": 2,
-     "lang": "es",
-     "dep": false
-    },
-    "203": {
-     "max": 2,
-     "lang": "zh",
-     "dep": false
-    },
-    "204": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    },
-    "205": {
-     "max": 2,
-     "lang": "en",
-     "dep": true
-    },
-    "206": {
-     "max": 3,
-     "lang": "en",
-     "dep": true
-    },
-    "207": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    },
-    "208": {
-     "max": 2,
-     "lang": "en",
-     "dep": true
-    },
-    "209": {
-     "max": 2,
-     "lang": "en",
-     "dep": true
-    },
-    "210": {
-     "max": 2,
-     "lang": "de",
-     "dep": true
-    },
-    "211": {
-     "max": 2,
-     "lang": "en",
-     "dep": true
-    },
-    "212": {
-     "max": 2,
-     "lang": "en",
-     "dep": true
-    },
-    "213": {
-     "max": 2,
-     "lang": "en",
-     "dep": true
-    },
-    "214": {
-     "max": 2,
-     "lang": "de",
-     "dep": true
-    },
-    "301": {
-     "max": 1,
-     "lang": "de",
-     "dep": true
-    },
-    "302": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "303": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    },
-    "305": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    },
-    "306": {
-     "max": 3,
-     "lang": "it",
-     "dep": false
-    },
-    "307": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    },
-    "309": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    },
-    "311": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    }
-   },
-   "names_enc": {
-    "alg": "AES-GCM/PBKDF2-SHA256",
-    "iter": 250000,
-    "salt": "6RM385fxCYFbHn2cA6USbw==",
-    "iv": "i2vd9Bp7JNelJ+HY",
-    "ct": "J3/pC0mOhduqXH8Dj/wZxa3sFbxlQqbOvgBwIwaHQ3K60s3q5QkrdOiGxO4uKkwmTRp3hCmgI4mb6Ku2mKosfSsKttMkpgSim97w0OQp6TQlWRGHxKSxltd2t56+NbyR072jF9qfceOH0k5unFpZ4U3TXle+k2yNRcTR6aZcmxd9m/0G8iG/AM2K3xh14jDxRsXgEkRV0ggXmzBCc69hDdp5mxvznhccKVSOnj2kqnWemb+j5XlJGgwkfEjz7cfsM2qKfzqgeu/79JHJldvoVbRWdDc86TYqYHKKVRs8NhH8GQPQlu2eShjJQEiNWbUi1dSzHiIFBJmH9I+WdmBzolyUjnYJhuTleE14UtZYSaUJ+LXQzUXU4r6kFGV0+VDXUD0obWPqbS9sQ9DXApkerxafcyYukMnwYFAUtWhOfCNqrzm2YAZ5D1u26utelVK5jpxOdcjcwjAx8pFbjNA1FyewgC62xhk07bzmuUSdghC8tc88VdCOGPX+FcQMu8E2axj6UwBp72CgNMV5Tbv1NIVMSUCEMNkmmGb5wxsYm1BjoLsM6HJEqCzznRTxbRvB7IqDldbPEPzlA52jdKuHr3PjiRx5/3+xgSmdk7M4k2K2IocE3xA0/TldDrWuFo/DkvHAbv9DZk2m2L43BqoRrEE7nheem/szFS4p92OQ92DNdEBboM3gZa7bUfsufXetTKXPEFTMwrRfmHEHhxelfqUwvNpY1Z0AAPFOcoxSAEORYmDK/W1XiQDzVNWNadRVxBfWsV927zczFR1h/bLD91xB/QD8WfMswF503Ct1S4f3Y/WwznsoL9vEMUaIglOUaP4TsRC0LoKfpwTFJBX0mkfoF7orck0FPdbgM21BbeiBkiK1jbOU8FbLZcq4EB9OaONeY61rJeImL8xmjygRG2gd3GN4bqb80ALzRIC78xllJmq5"
-   }
-  },
   "2026-12-23": {
    "rooms": {
-    "101": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "103": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "104": {
-     "max": 2,
-     "lang": "en",
-     "dep": true
-    },
     "105": {
      "max": 2,
      "lang": "en",
@@ -223,7 +32,7 @@
     },
     "111": {
      "max": 1,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "113": {
@@ -233,7 +42,7 @@
     },
     "114": {
      "max": 1,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "201": {
@@ -253,7 +62,7 @@
     },
     "206": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "207": {
@@ -263,22 +72,22 @@
     },
     "209": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": true
     },
     "211": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": true
     },
     "212": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": true
     },
     "213": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": true
     },
     "302": {
@@ -315,28 +124,28 @@
      "max": 2,
      "lang": "de",
      "dep": false
+    },
+    "313": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
+    },
+    "314": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
     }
    },
    "names_enc": {
     "alg": "AES-GCM/PBKDF2-SHA256",
     "iter": 250000,
-    "salt": "IigeIDCLz/qIAh54pwI8JA==",
-    "iv": "t97kA5Meeox6t2tc",
-    "ct": "HzfF6QwYSCwSOiSTt45BHcRCNeEUiqDfMb8xZ/9f+EnGX3FkpgX89PDkrnn36iNVIwFLq1TcgqM4YHZKN7rxXPF4W+Llzizfjci+swzIrmGDsmxRWvI5s4wxVAxdYDsFvQbneCzNeJxh5Qj3VKDF2EPiYCUQHJGsk7q1VSgdaddWLSHYmNpf1iWwJmU5KFMw4oVY0/3AlPaj+zkl7tJr9PmqumXkKPCNmaYKK0CKbicqaZNFlqu/qgbi4KxO9TcN3kEXea4H1BC9e67FRHIY0LcrRYPI9FAQuYYlIudEAiG0wrO/vz68exrWbB9E16rKxZT08JZD/2MWrmZ1z6S0NolAdirhOvmqKxVflw4VdZDQhFrU3BAPGBwDeR0diqo+YT1/QuWLhcJHaXOnLWm5BcBfKFuysGz9O9wCK6VaghW9cjAfH05SgptRK4Llg46BmAezFJY9yu8te656S2PGUyPpymFr0VapWFewY29t2aIjs9qfJMeOFlPeKckgLAwWKa7bIVYPFI0y1mnedzLqfjz9FkvS1oOY76FatASeHzKsncwcXagViiUeSy7l"
+    "salt": "leySm3NaeAwQMXVBg+iwjw==",
+    "iv": "dVUDWcoSCYL50N0u",
+    "ct": "Ama+tkyuVkyQm+qDoUzlKchz1kNJIPaRnamm1JRASGWglTHH/5uhiDcRaikvqy5k0om1uNC5NVP7MiAok9UAh1OS194rniK9pJ2vYgUOvINeoHLQOq107zuiY1xIfXOLlQY15p6/TELLIaEdRiYHOX3MPZ0ccuM835jerq1+AU+EcvetrLk1Na91kBMU9qH1Zd27/XSbCYavjGSgoKREBvAkoVWf4N4LbPU2t75AXgpPlFuYWXhv759jlFjaPkLI2OEK6wm7USSi9n+rXbg4MS33BlTxL3L4zrsX/g9uVNdEFcAihh/Sa7LmWCP836dWelLUD67DOmvLSV0adWUAC3q6fTBxsfIn7z70clznXReyklISEtLDRMGudKYnkMgL85O58N7UrFOW/oEjup1IORQABiJyjCJoE+bUTnVP3F7XdVqBlIosazUNKmtn7RAKWaaEfLir2aF0rnybHqF1R6yIdvTvUB/+B2lLcgB9YNS8T2xVRGzfFKepHmdSXcTDk6ORSL8nLELPr8D94dci/SzCCJ/kPcew+Aa7jaCGew3/Mgb0m8fy0zxpIi2vfCCb2qT5gQEJSDq4/KZIwfKolhKAfGjK4PfXrAz5+jcZ8drM2RmJA5YXV44otUhHEe95L0T1G1oEAwojMDYmtPZ7UauPJ77CRDVfGt3VxFF7X2a7pITQRbRsac+6mphA0M/8/vOljPxFqPpDllHGXi1U6j/xylnb3xb061mrm7lvz4GMUJDMRak="
    }
   },
   "2026-12-24": {
    "rooms": {
-    "101": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "103": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
     "104": {
      "max": 3,
      "lang": null,
@@ -359,12 +168,12 @@
     },
     "111": {
      "max": 1,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "114": {
      "max": 1,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "201": {
@@ -384,7 +193,7 @@
     },
     "206": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "207": {
@@ -435,6 +244,162 @@
     "311": {
      "max": 2,
      "lang": "de",
+     "dep": true
+    },
+    "313": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
+    },
+    "314": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
+    },
+    "408": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    }
+   },
+   "names_enc": {
+    "alg": "AES-GCM/PBKDF2-SHA256",
+    "iter": 250000,
+    "salt": "C5iUTdh8CE03BI4G0LxeLg==",
+    "iv": "5zZY+f01Q41lGC1c",
+    "ct": "O20s+XiT4I7ImJNSnGa9ZGezAg5xhfPqyr+Fs1DFTfFz9eV16KDqj5lMqaVHxjnU1DLrQ3C7yP3NLmaNJUxb7J85dkZanLUTHGKIhc1Wn68ahwGTcnWtT4qs3VY23O+NmSIAaoVFeL2n/hvl6E9+EF8yF+Dd5DfqvZ0xsijPwiKqnZGAgm2CjEFJ/3J398cj3TnnDG5a3j3VdDPb66DZMEusZM9Egsubcac1BoY6nElqPtrMD3f8KJFIe/Koq6DVnlu+ro2T7A6jzXgTM08DK1vF00ev2ieo9ybVr7F/GggC1iwSZTwYkLw91FAcnalgOiKzJOfA+ydrt9SUaIAKeBKmL1fOAWa0jwIG7R/xYojt4LHeoTbVouC6"
+   }
+  },
+  "2026-12-25": {
+   "rooms": {
+    "102": {
+     "max": 3,
+     "lang": null,
+     "dep": false
+    },
+    "104": {
+     "max": 3,
+     "lang": null,
+     "dep": false
+    },
+    "105": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "107": {
+     "max": 2,
+     "lang": "nl",
+     "dep": true
+    },
+    "108": {
+     "max": 3,
+     "lang": null,
+     "dep": false
+    },
+    "109": {
+     "max": 2,
+     "lang": "nl",
+     "dep": true
+    },
+    "111": {
+     "max": 1,
+     "lang": "en",
+     "dep": false
+    },
+    "113": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "114": {
+     "max": 1,
+     "lang": "en",
+     "dep": false
+    },
+    "201": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "202": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "203": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "204": {
+     "max": 3,
+     "lang": null,
+     "dep": false
+    },
+    "206": {
+     "max": 2,
+     "lang": "it",
+     "dep": false
+    },
+    "207": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "208": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "210": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "211": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "212": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "213": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "303": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "305": {
+     "max": 2,
+     "lang": "de",
+     "dep": true
+    },
+    "306": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "313": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
+    },
+    "314": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
+    },
+    "401": {
+     "max": 2,
+     "lang": null,
      "dep": true
     },
     "408": {
@@ -446,9 +411,9 @@
    "names_enc": {
     "alg": "AES-GCM/PBKDF2-SHA256",
     "iter": 250000,
-    "salt": "vGScUefd7+D4dIQ4/hKSTg==",
-    "iv": "21frSBqCnbsOSckU",
-    "ct": "FIR2WSPLSLyPyD8v91xG0wAHX5OaZ3sy8jlmmI3Mj7GIFIG875Fb1UjZ19/OpFn4o+KnSIT+SeJmtC9vuJSYujcYZfPlZq0VA9+tysmGlbMyIhzMKJPZS1SQ44iVtFO2RtxvqvH4li6auSIJ8fCJLX2o2RksCUDtF9X88cfMgHYQr9B9KSZKZpAqnbOXP63841cISETCLmNocH79MEcOg1Hd5U/iG8VgNafQoAdkWnGX/gIifVMtf4ychfoeRjfI/jXderefK4rErjFZ1CD7NF7P/xcaM/tBdEUC/U8="
+    "salt": "Gi1Yyx/tkEYt8upJQOKG7g==",
+    "iv": "n0Dnu3y9hbHBUIaG",
+    "ct": "+siKRhzyg7c/f5phoZnenQYs16sduUCFC/Tkc6Tgyah9ffC8HPfIzd1F0h+IxdHwCy8CZq/b4HJpDzhUB05U7oTze7Os1S8JOKpIz5y8Q9hfK+VQQXgXG2IOOLtXAhyyKOxVh6499pGojUzUm5E2KL+3VZdqjIkQ0d6glDaTV6GDzTvvsJpOcFKACiHarZnJYmdPR6V/Zli1YOHiHNwYKFEvz9USpnn3w1ylBtnvyIGz"
    }
   }
  }
