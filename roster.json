@@ -1,249 +1,8 @@
 {
  "property": "Alpstay – Smart Hotel Saslong",
  "source": "La Scatola",
- "generated": "2026-12-27T03:53:43Z",
+ "generated": "2026-12-28T03:53:45Z",
  "days": {
-  "2026-12-27": {
-   "rooms": {
-    "101": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "102": {
-     "max": 3,
-     "lang": "en",
-     "dep": false
-    },
-    "103": {
-     "max": 2,
-     "lang": "it",
-     "dep": false
-    },
-    "104": {
-     "max": 3,
-     "lang": "en",
-     "dep": true
-    },
-    "105": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "106": {
-     "max": 3,
-     "lang": "pl",
-     "dep": false
-    },
-    "107": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "108": {
-     "max": 3,
-     "lang": "de",
-     "dep": false
-    },
-    "109": {
-     "max": 2,
-     "lang": "pl",
-     "dep": false
-    },
-    "110": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "111": {
-     "max": 1,
-     "lang": "en",
-     "dep": true
-    },
-    "112": {
-     "max": 4,
-     "lang": "en",
-     "dep": false
-    },
-    "113": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "114": {
-     "max": 1,
-     "lang": "en",
-     "dep": true
-    },
-    "201": {
-     "max": 2,
-     "lang": "fr",
-     "dep": true
-    },
-    "202": {
-     "max": 2,
-     "lang": "it",
-     "dep": true
-    },
-    "203": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "204": {
-     "max": 3,
-     "lang": "ar",
-     "dep": true
-    },
-    "205": {
-     "max": 1,
-     "lang": "de",
-     "dep": true
-    },
-    "206": {
-     "max": 3,
-     "lang": "it",
-     "dep": false
-    },
-    "207": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "208": {
-     "max": 2,
-     "lang": "ar",
-     "dep": true
-    },
-    "209": {
-     "max": 2,
-     "lang": "it",
-     "dep": true
-    },
-    "210": {
-     "max": 2,
-     "lang": "ar",
-     "dep": true
-    },
-    "211": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "212": {
-     "max": 2,
-     "lang": "ar",
-     "dep": true
-    },
-    "213": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "301": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    },
-    "302": {
-     "max": 3,
-     "lang": "it",
-     "dep": false
-    },
-    "303": {
-     "max": 2,
-     "lang": "pt",
-     "dep": true
-    },
-    "304": {
-     "max": 3,
-     "lang": "de",
-     "dep": false
-    },
-    "305": {
-     "max": 2,
-     "lang": "de",
-     "dep": true
-    },
-    "306": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    },
-    "307": {
-     "max": 2,
-     "lang": "de",
-     "dep": false
-    },
-    "308": {
-     "max": 3,
-     "lang": "it",
-     "dep": false
-    },
-    "309": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "310": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "311": {
-     "max": 1,
-     "lang": "en",
-     "dep": false
-    },
-    "313": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "314": {
-     "max": 2,
-     "lang": "it",
-     "dep": false
-    },
-    "401": {
-     "max": 2,
-     "lang": "zh",
-     "dep": false
-    },
-    "403": {
-     "max": 2,
-     "lang": "de",
-     "dep": true
-    },
-    "405": {
-     "max": 2,
-     "lang": "de",
-     "dep": true
-    },
-    "406": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "407": {
-     "max": 2,
-     "lang": "en",
-     "dep": false
-    },
-    "408": {
-     "max": 1,
-     "lang": "cs",
-     "dep": true
-    }
-   },
-   "names_enc": {
-    "alg": "AES-GCM/PBKDF2-SHA256",
-    "iter": 250000,
-    "salt": "R+5hK5DOwE4yXxX+oFoqsA==",
-    "iv": "hLcBqA2wHFHErf4J",
-    "ct": "6wSEhaGIpc+wovPN4HObnHR/ucU8eoDExOSy3XJxisVFJKPDOixE3RBLrXXVqB/pYFIvDbi62A+5LXSE89WyZbcDkYLxZ5P8MSzK1AvTeOUcFVxUd/MSo5txJqv8DwOXk85KAI5vbLmxplhBW1LKWjsofSaHwFwZKNztPRTx0guecUBRTotm3kDjg+koyjFlRcaGdusTsv6S+F4hyyfIz10VscBep55zfUgm3lSTK4j/4GDux4yRgL2zFTT33LwgosTUO+bCrqx2WFKzjHB94o8ZTtJbs0dPaStke5R7Z2+XBktAHG78laOALQOsnNgWJvdaj1Eu5kYk6tIgmQ/R4ximQIwX/VYb2850j6gaxMWpP68/8JhkMU25PEhXBvOFc9URyrIGuLEzmTkpucYCiw5wKadW+SsR3r5GK5unG91Mc5GjC3CuDBvke+jNO9V4oCvSR1JLcVPtEZyBANo8JZAlBhmQLbxImtH6I49Os9HVRwc5WHR6fBnEaC+sCf4mDr99PKEznntFqmgt8cuJeh/WbqCkNSnKElye2wayodP96nLGpd4AXWZL96uCcQWpT/08vWa2xtoOxZAeHRxnI6i8CEonK65j2S5LBRrc/i+Hzu/HFOBjdsQSQ3Ks5ykcNxZmQxpAJO0iaMFJwpNRPUtZst2qQEDs1a5gSzFkwJJbrM2ufP7wFM1mYgOE4pnMlW0I1CDIxQQDyivHXRFvU8wM+nZJBsiAiJ76a0HzZM3BkexEDMAUYEwXGKzUYw7MmRVHpoZdqtdNDqMqKNixsHaZv0BWnb7lj3S0ByAaeFUk4dsUlivnS9xL8jBrFAmfaJQ/VetLuqt6aSaSNc7vKc1zBRUWO0hdhbILc+qEANrauybX0dgNwe4lKNWueFbv+HePW6tFwfxNVqIUd/pnNEn6H9jxLm8qEQj2ZMNICkYDljsea9rRlgtpY3vYcD1gz/FbrBrutVJryC/f+HbgRdSDsDZS9EzqvHA4Qc7RM/uWL9RYt/eMvVMvtdTmQMdjQ0p4mf79geENMUQO1KD/zVTDRy/wk1c1Lcs6V88X0W6AEf0caHcvAunc5jgEgbdR9cs96wdA9KxBwlZYQyDuNZ4d/o1hDl0H6Ap6Z+C7SaLpNfk/ul/v1kCvC28wVs9o2KVUVFBq/V7QUZ51blj1qBcJlJ31yUbTRemQvxjLh+tkntcx42lmTcQymI7eI7SJyCBm/1nNxrzS+lhhbhN1QHjhTp2Se5A1WoF9lNGNZc7N7DOZa4K7POAsgVdkkKVE2ofvTOIWCXKeaU5DvxMc11ibx8gRgxSedjpV4HMOxA=="
-   }
-  },
   "2026-12-28": {
    "rooms": {
     "101": {
@@ -263,7 +22,7 @@
     },
     "104": {
      "max": 3,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "105": {
@@ -298,7 +57,7 @@
     },
     "111": {
      "max": 2,
-     "lang": null,
+     "lang": "de",
      "dep": false
     },
     "112": {
@@ -313,17 +72,17 @@
     },
     "114": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "201": {
-     "max": 2,
-     "lang": null,
+     "max": 1,
+     "lang": "en",
      "dep": false
     },
     "202": {
      "max": 3,
-     "lang": null,
+     "lang": "nl",
      "dep": false
     },
     "203": {
@@ -333,12 +92,12 @@
     },
     "204": {
      "max": 3,
-     "lang": null,
+     "lang": "pt",
      "dep": false
     },
     "205": {
      "max": 2,
-     "lang": null,
+     "lang": "nl",
      "dep": false
     },
     "206": {
@@ -353,17 +112,17 @@
     },
     "208": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "209": {
      "max": 2,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "210": {
      "max": 3,
-     "lang": null,
+     "lang": "de",
      "dep": false
     },
     "211": {
@@ -373,7 +132,7 @@
     },
     "212": {
      "max": 2,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "213": {
@@ -383,7 +142,7 @@
     },
     "214": {
      "max": 2,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "301": {
@@ -398,7 +157,7 @@
     },
     "303": {
      "max": 2,
-     "lang": null,
+     "lang": "de",
      "dep": false
     },
     "304": {
@@ -408,7 +167,7 @@
     },
     "305": {
      "max": 2,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "306": {
@@ -443,7 +202,7 @@
     },
     "312": {
      "max": 2,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "313": {
@@ -463,12 +222,12 @@
     },
     "403": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": true
     },
     "405": {
      "max": 2,
-     "lang": null,
+     "lang": "de",
      "dep": false
     },
     "406": {
@@ -483,16 +242,16 @@
     },
     "408": {
      "max": 2,
-     "lang": null,
+     "lang": "en",
      "dep": false
     }
    },
    "names_enc": {
     "alg": "AES-GCM/PBKDF2-SHA256",
     "iter": 250000,
-    "salt": "GMz4m98aBCOrlMs9JFIt7A==",
-    "iv": "q/mhXqpcNRkm+Kgh",
-    "ct": "XK8lYggcSJKUNG1N2AK9f3oebShwcV0+/uhsaCNcix+9l0GI/p57XEns2rW8FY+7Sgz0WfqX3obBHRfgDpNYmbzQ+FgihTu16TzWfLHnD4HvlSoP4ySFq0NNBgcusruCvQKgMcElDZT3t0/uefu9sOGLKfhrvpRKibixYWwoaro8urwQpgC3ZYW0zR9UvMHD3FmJPojCQs1H5pzUhFeUT8w6fCkybNXZPhBKD76Uz5T6GtkkviadvuNWMh+QaDn8lTE9RbQBAM67F7NSXoITDOXJewM0USbSWXmOid6SAi9PxRC3k2vPL2JMq4A4WKm/pndtY/025Sxbtd/pgISwDfo+2xZx4ZEwIWzdSiwQHlY66Uvx8CBCKRs9mhzq70QkjjMlkWFXYhc+rDMcAWwpbeFX1uD/9HYI/zG1OlJE+o3LAWXFBF1xr1JWhNW+UwmMcHk3JU5fcR2V6YgHzSEjeHdPfqzzH0VPI+ne/EURYIRtIT/3BgVF7gpVYjYh7fBLixrFvNZ3TvGBbCIpuGuXU5lwb9XNLWt/mwWw05tdRy7S+YhrC0b7dc6flQ3BwXXEXPLhcd97haoNMn+HBM+tXTGlPma0OYfJb8iYWE8iM+rTcC6yZ4/zb9tf3gogjb/2JLyZJLt9lCdA61aQvJ6/3DBN2qvRpIbV1x7z6Qj8vg+jg/LDKYqsrC7oOg6yujKf5WsZ8cP82dWGMQgo8xg4AQmc6L1JN7I3R2bf7fRoTzTLiSRbHpxNQ3kMrc7mhiMjN18gNsLKvJGoxg58HdywEaW13u7QsyGSvqll4d5w5rYHcYGQEYLQGtpEDblkg0YfpnpcCEeAWKYvDebRn3ZtLwq7ZxEXcWzz5hqORypB8bYH1UVb"
+    "salt": "QSBCSWwRtxjfnjbq6lzXRQ==",
+    "iv": "fKpMARyEbd1rrG3Q",
+    "ct": "VePlfPiUST3Fd/G0uyKKO5CJf8vZFGK0MCUCjAsQ45TBJA59DowPUPjRtmjnTHpcyTc6FEtOfrQlViY09ysj/E4hb4XdUmNa32G71R2BE7TUzY14TsnK+NoMOJWhspcY3YIonRL7eBGoVD8MMmApl1Zu7Jzkj91v0j+cxAa+IOEhrhTzBMGtAZhPecgiDWcXQdLpO72Q6PCH8Q39aZSnlk5YnYX0CzyjjJiF11CUDpHDl2tWyvfythFN+0+MaZbs1g8atEuy8QICOyVNTbbNUTkHuo2Gw4YutKnarYxwX9jSmXUUXWDXyxkp273hpEL4dGYr7FyYouR+YA3N9ujLGAimIYXJNt7pWZoeAzV5eEH3/W8Lvp0PN1u2kkLd7T119S7VPdR+bUKqnQ9K8hlt8h/QiRR03fz6CWO/xFVuwDEU3HfHSVGKyD+3CrMIIQVaORKom/mU4vfm1z715Jd3JMIL1WYnXR73uksAeB9GJaT4qpAzAcXpgyfUqY5gyaLf7bDD1FOoGuPOxYDUEx74L6D5cAV7kdlEVdVyOis9cRjg5mefwEbDQKngh8bC0eTA0C5HVu/ti8JDdalfzFbePzvgh1iSeXqTFjMZUoQlc2EJIT+78ORHTeazWbj7PELRGe98D48lS8Qs0jCARQBCCUhj1B01zRDW8tRu5lIXN5pOrBprzrLcqpfBkrfzjwiDlCs8LOS9s0KLrcdEd+xV0W6B/uzuqlsHqBOFhD+Q+yhqA6Z+dkfQbZ6/qvCG5ZCW9v19rAHMxNfftS+MDrhjvNgLPDYTFSqpSzR21IEzoxnoPr0G7fpgKfw2jGB903G9Er/k/6DBLGmYQ882GWXM+sHrPYjWQKGbP1DNVvfPJl0O9sKKqqef6FUQIFyl3P52WH1pv1ouU2aVbJ6HEmqjYLO/MTu6pAv6HVId4jjoYdbZ+mb8v6CDmysJDzVyCAhM0G2rqc+WGP2E6gsMI02o8kWcTlI6J2L0gWFdcOQp/iyz1SniH73eBz4R6h6R8bIO74JVKoBZXvusermRMEedC9YtqoJRFggxuEk0X8UJa3qG562MUA8ZwvAwXsvpHBYidltKnFvcy3HMKXlocEAmH1bgqp+LG5W7TLbjX6JCe2eQZ86GH146ayFnyBHIlULs5Ni6xRL0QdX/iPoW9qF0JceofrZfX6CkwfmSqPJhxlM0Wsr2/CUCbN1qcZoCcFr+qW/pNDbUwDzg2cwL5O1SbQcELR/JyoG906OWOpLxUx+xK/44vGzIYT1V1jZtvO3AX0jPRP61HfsgbM96E+y/6sxfTO74JmVp5nXFx3Wc0OwvNpwXIPuNfnInIyQOLyMzy8x9KhvpsPrAuJt+qsSo31NO4xyFYP0A8mre1ig/cJVbR15D"
    }
   },
   "2026-12-29": {
@@ -514,7 +273,7 @@
     },
     "104": {
      "max": 3,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "105": {
@@ -549,7 +308,7 @@
     },
     "111": {
      "max": 2,
-     "lang": null,
+     "lang": "de",
      "dep": true
     },
     "112": {
@@ -564,17 +323,17 @@
     },
     "114": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "201": {
-     "max": 2,
-     "lang": null,
+     "max": 1,
+     "lang": "en",
      "dep": false
     },
     "202": {
      "max": 3,
-     "lang": null,
+     "lang": "nl",
      "dep": false
     },
     "203": {
@@ -584,12 +343,12 @@
     },
     "204": {
      "max": 3,
-     "lang": null,
+     "lang": "pt",
      "dep": true
     },
     "205": {
      "max": 2,
-     "lang": null,
+     "lang": "nl",
      "dep": false
     },
     "206": {
@@ -604,22 +363,27 @@
     },
     "208": {
      "max": 2,
-     "lang": null,
+     "lang": "it",
      "dep": false
     },
     "209": {
      "max": 2,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "210": {
      "max": 3,
-     "lang": null,
+     "lang": "de",
      "dep": false
+    },
+    "211": {
+     "max": 2,
+     "lang": null,
+     "dep": true
     },
     "212": {
      "max": 2,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "213": {
@@ -629,7 +393,7 @@
     },
     "214": {
      "max": 2,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "301": {
@@ -644,12 +408,12 @@
     },
     "303": {
      "max": 2,
-     "lang": null,
+     "lang": "de",
      "dep": false
     },
     "305": {
      "max": 2,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "306": {
@@ -684,7 +448,7 @@
     },
     "312": {
      "max": 2,
-     "lang": null,
+     "lang": "en",
      "dep": false
     },
     "313": {
@@ -709,7 +473,7 @@
     },
     "405": {
      "max": 2,
-     "lang": null,
+     "lang": "de",
      "dep": false
     },
     "406": {
@@ -724,16 +488,267 @@
     },
     "408": {
      "max": 2,
-     "lang": null,
+     "lang": "en",
      "dep": false
     }
    },
    "names_enc": {
     "alg": "AES-GCM/PBKDF2-SHA256",
     "iter": 250000,
-    "salt": "UX1XLfbwNvfmuO5PtkCm8g==",
-    "iv": "MVnoVL1tINp7te6m",
-    "ct": "/UhtD3EJ76eygolApjOXhugnEhooECefvPFfSU/A+UZv9RQpnZLSzRWWECrL5l6mbaT3uYKJqiagEbLElboJLV/qTMDr07hxThMYuwANulcX6goLRK4S9TZCr2dfVPUIInJalUM4VwFUzAbft4YavuF0pLi/4kaQb/U/iQymiwKXNAR+3Bb1jNcsrKAYfEkzQgaueZ5XjFSCDRYfbIhi+RXfsJ4bYAvlfcbFadlEgGZppH2qfYp6LQMUKcJTHa54vz5sdbM18x0toENCi2G6A5OYpCoKMV8FSqrK1yKqXe/GmiWIeIz4yzep5lVJ09YzUoWweJWrZCwAVAMML2N9YOmH7IMaLURLrKJQ3baJ8eufU2eiyqTqkQaxFDd38qSJ1SbDAax6d87xnaZUjQbl0qgh1SE8U4QsJ1lU1J8z7NN3Al9ty0S9vlqX/yOma5U4EluCUhVmf7m4QbDBMr4VWPBN3fqtdo1IaQlZH8fS0QPlm8AjdsycxlqvPQQ80+7+7NVtd5xN4KbCTFiAxQJhwDswuoHbt0UKWYBuwOILQON2eRWDv4kV4N23CDK/xu62MBALl4ahmG90RCzlyICzWapngJwrHQcaJVs/aQSzxuTM+fHrlajr02o="
+    "salt": "hEJAE7uSSgwzCqx1fKfD+Q==",
+    "iv": "cZQ3sCOEGpXONutP",
+    "ct": "MRFF+jA2R00f8NEpom4rWp/5XIq3tO4rZGvYGD3v5WvIf8VaNKNZ2V6QwAtS2OJSrvuIZ7ENlCuSR/LAHDhhHoovlkwaSk9URICiX2LXe10Y0KIMZOxTy1F0xvRJDKAJ8/QmCHUa/aSPXVA9lKmoVqs7+hPOXfPatmiw98slHoSL4KjJgK31b9ZpqrkAN+g9cSLk1bFhLFBjv6MYORnE2ZeQvUJqJHfm5DPAOpY/MSGFVwjmNjgpQWpNu7uyiOmuC2XhpfFvtN8dsBlYS+3uv5H1/u6/1pxZhlPXGN2/NIPiMbm55AfN3Mma50zjbAYZ0XWXTAO0I47XQdcwM98T35BIDxu78Ll3/TSGtPD13gg35y7p/pdnO97vv9MWYaPEofoMYUiLlq01klxtyYAFbLx8ztQsn43UmYBXc9OkQ+rooDryrgd12THkiMxCi3ABGcSzUEgqs+Fg4905/wOehHV+DbU+mCTrIwfj76QDKm8AEp/UBJVRe8oEfSRN/TQpX0Rhex9PdYRSwBfNNB7zmgGImPoZv0Y2kxQg7I+S2M5DLR4PkdgSg9w72hVb08MuCKC9kpKNdK08TnOrwN0iNLEUcQJvtHd4cNbGGw6Td9wekcUOmUN2PW8VUchc86oPmTaaIv/yWONh02tCwdFJQJRoqJS9OIV8hmaAy8nyQ3xAk35MSqQdf4vkgmbMfszUtyRjktmKZwiCGoRWUV0Vl/HC38En3P7tyl8EoAeFNx4PsIs/8vf2JQzUvTfdr/RVvdMHrtMJ4ksfrKUWx9f8XPFQMb+BGexKwHCPkaimOV8yogtCaRRH/Xyvj9zVJ9uNRGFkjkh8X577snznAum5Lhh5Okbll03JJ47sC+o3ITeXROrID2lF/ugVrSAtQ0027hmbGv+0BISvZnLUsEDHVmjrBhiPrntxmX+i28R0+3VDO6QBCNiz1tkJkPmg6KQ9jgFbu/A3Zst/bwWsoLq5JxwWVTZyaHo/om/R4DWBA/9/1CYWzVp/ysxvFS8Q65rOcBfXfTsqZEbNAm0/EqLYhQB6SZd29dRnsvlhj0oRjVna8v9Lfgu4/5XaCty/UV2OuSx6v8ORztU389PAtfX7tgIzDSM="
+   }
+  },
+  "2026-12-30": {
+   "rooms": {
+    "101": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "102": {
+     "max": 3,
+     "lang": "en",
+     "dep": true
+    },
+    "103": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "104": {
+     "max": 3,
+     "lang": "it",
+     "dep": true
+    },
+    "105": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "106": {
+     "max": 3,
+     "lang": "pl",
+     "dep": false
+    },
+    "107": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
+    },
+    "108": {
+     "max": 3,
+     "lang": null,
+     "dep": false
+    },
+    "109": {
+     "max": 2,
+     "lang": "pl",
+     "dep": false
+    },
+    "110": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "111": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "112": {
+     "max": 4,
+     "lang": "en",
+     "dep": true
+    },
+    "113": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "114": {
+     "max": 2,
+     "lang": "it",
+     "dep": true
+    },
+    "201": {
+     "max": 1,
+     "lang": "en",
+     "dep": false
+    },
+    "202": {
+     "max": 3,
+     "lang": "nl",
+     "dep": false
+    },
+    "203": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "204": {
+     "max": 3,
+     "lang": null,
+     "dep": false
+    },
+    "205": {
+     "max": 2,
+     "lang": "nl",
+     "dep": false
+    },
+    "206": {
+     "max": 3,
+     "lang": null,
+     "dep": false
+    },
+    "207": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
+    },
+    "208": {
+     "max": 2,
+     "lang": "it",
+     "dep": true
+    },
+    "209": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
+    },
+    "210": {
+     "max": 3,
+     "lang": "de",
+     "dep": false
+    },
+    "211": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "212": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
+    },
+    "213": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "214": {
+     "max": 2,
+     "lang": "en",
+     "dep": true
+    },
+    "301": {
+     "max": 2,
+     "lang": "de",
+     "dep": true
+    },
+    "302": {
+     "max": 3,
+     "lang": "it",
+     "dep": true
+    },
+    "303": {
+     "max": 2,
+     "lang": "de",
+     "dep": true
+    },
+    "304": {
+     "max": 3,
+     "lang": null,
+     "dep": false
+    },
+    "305": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
+    },
+    "306": {
+     "max": 3,
+     "lang": null,
+     "dep": false
+    },
+    "307": {
+     "max": 2,
+     "lang": "de",
+     "dep": false
+    },
+    "308": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "309": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
+    },
+    "310": {
+     "max": 2,
+     "lang": "en",
+     "dep": true
+    },
+    "311": {
+     "max": 2,
+     "lang": null,
+     "dep": true
+    },
+    "312": {
+     "max": 2,
+     "lang": "en",
+     "dep": true
+    },
+    "313": {
+     "max": 2,
+     "lang": "en",
+     "dep": true
+    },
+    "314": {
+     "max": 2,
+     "lang": "it",
+     "dep": true
+    },
+    "401": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "403": {
+     "max": 2,
+     "lang": null,
+     "dep": false
+    },
+    "405": {
+     "max": 2,
+     "lang": "de",
+     "dep": true
+    },
+    "406": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
+    },
+    "407": {
+     "max": 2,
+     "lang": "en",
+     "dep": false
+    },
+    "408": {
+     "max": 2,
+     "lang": "en",
+     "dep": true
+    }
+   },
+   "names_enc": {
+    "alg": "AES-GCM/PBKDF2-SHA256",
+    "iter": 250000,
+    "salt": "dPdn2T+7WcIOu0qxPUuOkw==",
+    "iv": "Q3T2O/XS0ycOFlGu",
+    "ct": "pU5niXW9US8qU+gC9lGCJlps/TkUx6TJlup2pazFnDJJ6Y1NZwxNgumDLObyZC7/ZgDNGWBdqguJuRd9l+WJB7usFMsdQrsYsxfKMp1PkTNA3EofXBxWnJMpHX9CjryNMDIVCWeSrXKgSemywP4NcD89wZrsd+AMfph/yeZFHsUaE9+0qTInApqc7gfuzif9xMhOwqctvwm5qm9zhgW0doNzZHDLmmUvzCGBf7chvV5s7dzothp9+qAzQ4StlaeqD3PpNpN6QpBOk+16d+nkYsGVebXYw2hZin/NxRFi6PpcQ0rAiSEqngNcQ2ed7SBSdGXaaUvReWRpQR8B57ojMWv/Np4x43XQWnpEQwUlYqX+LX12kE3AxnqNDho3X24nz5ju7hs4lphENmUPWf9LsiycZv62wMLhqzqniEdLpP9crSANtSblstiwKJOtxwshwfgxr5XxeWsCQjG4zo/yL0Ztilidve1EsC1pwvlp7JuhCIbdwBxGBW9RW827P6MtxbZBkB+CTrvIqeElmP2/ajCLHE01rF+gbyMMbKQ5yq/0m8mOqXRzSssJQ2H+tZH/B29WxvfigetohXWqBEUJegma5Ip1L19V4fhCKEHp5sBHDsBlkfr5I6NDMuXv5lQKn2Z3UbGZMypDZqVDDSP+hkSu7z0Ydrr1nhCNMfNrHNFi6KW3Mmvw2AufmQDEWYwwtFmn6e/Uy99QC+rxpRgeHMuhOBhRqcW994msWk+I1mdZVT1+ocBSiaooIDRa3h2KGprjVYXmm9RQ7ItoHO/vwHzKfA5bt6jbI3cf3MU3VaaBcIJv2gphl6C5BjRGjhE56bZhnT0LmN2xaCYgFkvQwqYJVahBzLH/"
    }
   }
  }
